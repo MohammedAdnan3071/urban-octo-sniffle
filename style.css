@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+}
+
+#nav {
+    height:80px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 50px;
+}
+
+#nav-part1 {
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    gap:5px ;
+}
+
+#nav-part2 {
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    gap:50px ;
+}
+
+#nav-part h4{
+    font-size: 16px;
+    font-weight: 600;
+
+}
+
+#nav-part2 h4 span{
+    color: rgb(109, 109, 208);
+    margin-left: 25px;
+}
+.logo{
+   height: 30px;
+   width: 30px;
+    background-color: black;
+    border-radius: 50%;
+}
+
+#nav2{
+   display: flex;
+   align-items: center;
+   height: 70px;
+   width: 100px;
+   gap: 100px;
+   padding:  0 50px;
+
+}
+
+#nav2 h3{
+    font-size: 18px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+#content {
+    height: calc(100% - 150px );
+    width: 100%;
+    /* background-color:beige; */
+}
+
+#text-content{
+     height: 50%;
+    width: 100%;
+    background-color:rgb(206, 216, 216);
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+}
+/* oveflow x :auto in css controls how horizontal overflow is handled
+ it means :
+ the browser will add a horizontal scrollbar only when the content is wider than the container.
+ if the content fits, no scrollbar appears.
+ It allows the user to scroll horizontally to see the overflowd content without forcing the scroll bar to always be visible
+
+*/
+
+#text-content::-webkit-scrollbar{
+  height: 6px;
+    background-color: transparent;
+}
+ #text-content::-webkit-scrollbar-thumb{
+    background-color: orangered;
+ }
+
+
+.elem{
+    flex-shrink: 0;
+    height: 100%;
+    width: 70%;
+    /* background-color: red; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.elem h1{
+    font-size: 130px;
+    font-weight: 300;
+}
+
+
+#image{
+   height: 60%; /*The container will take up 60% of the height */
+   width: 100%;
+   /* overflow: hidden; If the image is larger than the container,the extra parts will be hidden */
+   display: flex;
+   overflow-x: auto;
+
+}
+
+
+#image img{
+    flex-shrink: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* Flex shrink 0 in css tells a flex item that  it should never shrink when the flex container runs out of space
+Normally, flex items shrink proportionally to fit when their parent, but setting this property to 0 makes the item keep its original size .
+this can be useful for elements like buttons, logos,or images that must remain a fixed size , but it can also cause the container to overflow if there is not enough room for all items
+*/
+
+#image::-webkit-scrollbar{
+    display: none;
+    background-color: transparent;
+}
+
+#image::-webkit-slider-thumb{
+    background-color: deepskyblue;
+}
